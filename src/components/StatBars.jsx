@@ -29,9 +29,9 @@ const statsDefault = [
     }
 
 ]
-export default function StatBars(){
+export default function StatBars({stats = statsDefault}){
     return (
-    statsDefault.map((stat) => {
+    stats.map((stat) => {
         return <StatBar key={stat.name}{...stat} />
     })
     );
