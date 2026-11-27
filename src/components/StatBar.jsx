@@ -6,7 +6,7 @@ export default function StatBar(
 
     const TauxRemplissage = (current / max) * 100;
 
-     return <div className={'stat-bar stat-bar--${type}'}>
+     return <div className={"stat-bar stat-bar--"+ type}>
          <div className={"stat-bar__label"}>
              <span className={"stat-bar__name"}>{name}</span>
              <span className={"stat-bar__value"}>{current} / {max}</span>

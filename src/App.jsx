@@ -1,6 +1,8 @@
-import StatBar from "./components/StatBar.jsx";
 import './App.css'
+import StatBars from "./components/StatBars.jsx";
+
+
 
 export default function App(){
-  return <StatBar name={"Kagero"} current={2000} max={3000} type={"mana"}/>;
+  return <StatBars/>
 }
