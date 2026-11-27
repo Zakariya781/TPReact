@@ -1,3 +1,5 @@
+import './StatBar.css'
+
 export default function StatBar(
     {name, current, max, type}
 ){
